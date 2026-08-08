@@ -12,6 +12,7 @@ public class LoginPage {
 	private final By loginbtn = By.xpath("//input[@value='Login']");
 	private final By forgottenpwdlink = By.linkText("Forgotten Password");
 	private final By header = By.tagName("h2");
+	private final By shop = By.linkText("shop");
 	
 	
 	public LoginPage(WebDriver driver) {
